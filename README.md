@@ -39,4 +39,3 @@ Os detalhes do escopo, das regras de negócio, dos requisitos e dos critérios d
 - Cássio Martins Ceribelli
 - Ryan Guilherme Almeida de Camargo
 - Kauan Martins Silva
-- Ícaro Henrique Timóteo Severino

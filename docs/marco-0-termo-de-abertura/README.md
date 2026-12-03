@@ -14,11 +14,7 @@ Ele serve como referência inicial para o desenvolvimento da documentação e da
 
 - [Termo de Abertura — PDF](termo-de-abertura.pdf)
 
-O termo já havia sido entregue. A atualização disponível nesta pasta inclui o Marco 0 na tabela de entregas e identifica os responsáveis por seus nomes completos e RAs. Ícaro passa a responder pelo Termo de Abertura, e Kauan pela Decisão Arquitetural, mantendo o restante do conteúdo acordado e as datas existentes.
-
-## Responsável pelo marco
-
-Ícaro Henrique Timóteo Severino — RA: 8261100640.
+O termo já havia sido entregue. A atualização disponível nesta pasta inclui o Marco 0 na tabela de entregas e identifica os responsáveis por seus nomes completos e RAs. Kauan responde pela Decisão Arquitetural.
 
 ## Registro da entrega
 
